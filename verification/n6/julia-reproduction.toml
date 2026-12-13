@@ -1,0 +1,147 @@
+exact_certificate_verified = true
+template_solver_status = "OPTIMAL"
+julia_version = "1.12.6"
+selected_template_level = 2
+fit_solver_status = "SLOW_PROGRESS"
+started_utc = "2026-12-13T07:51:49.233"
+lambda = "91//100"
+total_wall_seconds = 1890.631683307
+dimension = 6
+peak_process_rss_bytes = 24188936192
+updated_utc = "2026-12-13T08:23:19.915"
+lean_kernel_verified = false
+
+[steps.reduced_SDP_least_squares]
+peak_process_rss_bytes = 3183751168
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:56:59.517"
+finished_utc = "2026-12-13T07:57:09.524"
+sampled_step_rss_bytes = 3159404544
+wall_seconds = 10.006329008
+
+[steps.rational_recovery]
+peak_process_rss_bytes = 4102324224
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:57:20.756"
+finished_utc = "2026-12-13T07:57:32.928"
+sampled_step_rss_bytes = 3645145088
+wall_seconds = 12.171584116
+
+[steps.independent_exact_verification]
+peak_process_rss_bytes = 22574317568
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:57:34.852"
+finished_utc = "2026-12-13T08:22:27.068"
+sampled_step_rss_bytes = 21217271808
+wall_seconds = 1492.215489841
+
+[steps.target_construction]
+peak_process_rss_bytes = 1091551232
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:51:49.333"
+finished_utc = "2026-12-13T07:51:52.417"
+sampled_step_rss_bytes = 1080213504
+wall_seconds = 3.084495206
+
+[steps.selected_kernel_and_block_reduction]
+peak_process_rss_bytes = 3099865088
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:56:49.804"
+finished_utc = "2026-12-13T07:56:59.461"
+sampled_step_rss_bytes = 3099865088
+wall_seconds = 9.657249461
+
+[steps.coefficient_system]
+peak_process_rss_bytes = 3013750784
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:55:34.541"
+finished_utc = "2026-12-13T07:56:33.747"
+sampled_step_rss_bytes = 2437791744
+wall_seconds = 59.205568463
+
+[steps.equality_gauge_fill]
+peak_process_rss_bytes = 4027752448
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:57:10.867"
+finished_utc = "2026-12-13T07:57:20.699"
+sampled_step_rss_bytes = 3643047936
+wall_seconds = 9.832119245
+
+[steps.SOS_numerical_solve_level1]
+peak_process_rss_bytes = 3013750784
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:56:34.149"
+finished_utc = "2026-12-13T07:56:45.314"
+sampled_step_rss_bytes = 2621693952
+wall_seconds = 11.165048531
+
+[steps.SOS_numerical_solve_level2]
+peak_process_rss_bytes = 3013750784
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:56:46.602"
+finished_utc = "2026-12-13T07:56:48.434"
+sampled_step_rss_bytes = 2651054080
+wall_seconds = 1.831556663
+
+[steps.group_construction]
+peak_process_rss_bytes = 2723164160
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:51:52.503"
+finished_utc = "2026-12-13T07:55:34.158"
+sampled_step_rss_bytes = 1647386624
+wall_seconds = 221.655068204
+
+[solver_runs.level2]
+solve_seconds = 0.5383801758289337
+raw_status = "Mosek.MSK_SOL_STA_OPTIMAL"
+optimizer_threads = 8
+termination_status = "OPTIMAL"
+time_limit_seconds = 3600
+primal_status = "FEASIBLE_POINT"
+lambda = 1.2155615395402743
+has_values = true
+
+[solver_runs.least_squares_fit]
+solve_seconds = 3.1323913037776947
+raw_status = "Mosek.MSK_RES_TRM_STALL"
+optimizer_threads = 8
+termination_status = "SLOW_PROGRESS"
+time_limit_seconds = 600
+epsilon = 1.0e-6
+primal_status = "UNKNOWN_RESULT_STATUS"
+has_values = true
+
+[solver_runs.level1]
+solve_seconds = 0.21978741139173508
+raw_status = "Mosek.MSK_RES_TRM_STALL"
+optimizer_threads = 8
+termination_status = "SLOW_PROGRESS"
+time_limit_seconds = 3600
+primal_status = "NO_SOLUTION"
+lambda = "unavailable"
+has_values = false
+
+[template_statistics]
+weight_kinds = ["main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "single", "single", "single", "single", "single", "single", "single", "single", "single", "single", "single", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same"]
+target_degree = 6
+block_labels = ["main_6_6_t-1_d0", "main_6_6_t1_d0", "main_6_5-1_t0_d0", "main_6_4-2_t0_d0", "main_6_4-1-1_t0_d0", "main_6_3-3_t0_d0", "main_6_3-2-1_t0_d0", "main_5-1_5-1_t-1_d0", "main_5-1_5-1_t1_d0", "main_5-1_4-2_t0_d0", "main_5-1_4-1-1_t0_d0", "main_5-1_3-3_t0_d0", "main_5-1_3-2-1_t0_d0", "main_4-2_4-2_t-1_d0", "main_4-2_4-2_t1_d0", "main_4-2_4-1-1_t0_d0", "main_4-2_3-3_t0_d0", "main_4-2_3-2-1_t0_d0", "main_4-1-1_4-1-1_t-1_d0", "main_4-1-1_4-1-1_t1_d0", "main_4-1-1_3-3_t0_d0", "main_4-1-1_3-2-1_t0_d0", "main_4-1-1_3-1-1-1_t0_d0", "main_3-3_3-3_t1_d0", "main_3-2-1_3-2-1_t1_d0", "main_3-1-1-1_3-1-1-1_t1_d0", "single_5_5_t-1_d0", "single_5_5_t1_d0", "single_5_4-1_t0_d0", "single_5_3-2_t0_d0", "single_5_3-1-1_t0_d0", "single_4-1_4-1_t-1_d0", "single_4-1_4-1_t1_d0", "single_4-1_3-2_t0_d0", "single_4-1_3-1-1_t0_d0", "single_3-2_3-2_t1_d0", "single_3-1-1_3-1-1_t1_d0", "disjoint_4_4_t-1_d-1", "disjoint_4_4_t-1_d1", "disjoint_4_4_t1_d-1", "disjoint_4_4_t1_d1", "disjoint_4_3-1_t0_d-1", "disjoint_4_3-1_t0_d1", "disjoint_4_2-2_t0_d-1", "disjoint_4_2-2_t0_d1", "disjoint_4_2-1-1_t0_d-1", "disjoint_4_2-1-1_t0_d1", "disjoint_3-1_3-1_t-1_d-1", "disjoint_3-1_3-1_t-1_d1", "disjoint_3-1_3-1_t1_d-1", "disjoint_3-1_3-1_t1_d1", "disjoint_3-1_2-2_t0_d-1", "disjoint_3-1_2-2_t0_d1", "disjoint_3-1_2-1-1_t0_d-1", "disjoint_3-1_2-1-1_t0_d1", "disjoint_2-2_2-2_t1_d1", "disjoint_2-1-1_2-1-1_t1_d1", "same_5_2_4", "same_5_2_3-1", "same_5_2_2-2", "same_5_2_2-1-1", "same_5_1-1_4", "same_5_1-1_3-1", "same_4-1_2_4", "same_4-1_2_3-1", "same_4-1_2_2-2", "same_4-1_2_2-1-1", "same_4-1_1-1_4", "same_4-1_1-1_3-1", "same_3-2_2_4", "same_3-2_2_3-1", "same_3-2_2_2-2", "same_3-2_1-1_4", "same_3-2_1-1_3-1", "same_3-1-1_2_4", "same_3-1-1_2_3-1", "same_3-1-1_2_2-1-1", "same_3-1-1_1-1_4", "same_3-1-1_1-1_3-1"]
+dimension = 6
+relaxation_order = 3
+degree_bound = 6
+gram_coordinates = 3530
+coefficient_rows = 254
+variables = 36
+block_dimensions = [4, 11, 20, 10, 5, 3, 1, 10, 21, 16, 11, 4, 3, 2, 7, 6, 2, 2, 1, 6, 1, 2, 1, 1, 1, 1, 7, 14, 16, 4, 1, 4, 10, 3, 2, 1, 1, 14, 13, 14, 26, 17, 23, 2, 5, 2, 1, 5, 4, 5, 12, 1, 3, 1, 2, 1, 1, 25, 16, 4, 1, 12, 5, 19, 14, 3, 2, 11, 5, 5, 3, 1, 2, 1, 1, 2, 1, 2, 1]
+equality_multiplier_coordinates = 87
+coefficient_columns = 3617
+gram_blocks = 79

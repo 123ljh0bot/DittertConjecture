@@ -1,0 +1,38 @@
+source_commit = "a35a8a753e23dd9fb1fa39779df24185c16529bd"
+source_tag = "paper-revision-2026-12-13-v3"
+julia_version = "1.12.6"
+mosek_runtime_version = "11.2.5"
+mosek_jl_version = "11.2.1"
+scope = "Certificate construction and independent exact arithmetic verification"
+dependency_setup = "Julia dependencies instantiated using the existing package cache"
+published_snapshot_note = "The subsequent snapshot refreshes manifest metadata without changing dependency versions or the tested source and inputs."
+
+[n4]
+lambda = "8/13"
+regenerated_sha256 = "f72728924a32cfa35384af71b8c5be718d0c083b33d3ca8df12771071ee6aed2"
+timing_run_sha256 = "f72728924a32cfa35384af71b8c5be718d0c083b33d3ca8df12771071ee6aed2"
+published_sha256 = "bb1d5fef7fa79ce0be51ddfc0a9f5b3b348047d6025e0208aa2c62b55b8a8b0f"
+regenerated_exact_verification_passed = true
+published_exact_verification_passed = true
+matches_timing_run_byte_for_byte = true
+wall_seconds = 52.971979383
+
+[n5]
+lambda = "12/25"
+regenerated_sha256 = "98740b25e3365a47d862741fe5b888ff2465bfd75018016a19f2ab8e6e198758"
+timing_run_sha256 = "98740b25e3365a47d862741fe5b888ff2465bfd75018016a19f2ab8e6e198758"
+published_sha256 = "4228c90c22c6dbb6b43b7e8df65b101257b7579eaa85df466e7d55cd285516d6"
+regenerated_exact_verification_passed = true
+published_exact_verification_passed = true
+matches_timing_run_byte_for_byte = true
+wall_seconds = 266.17251648
+
+[n6]
+lambda = "91/100"
+regenerated_sha256 = "f366fdad7e591f77079f596814dba261d9c80330f54d0f01098fce6f694a1e74"
+timing_run_sha256 = "f366fdad7e591f77079f596814dba261d9c80330f54d0f01098fce6f694a1e74"
+published_sha256 = "e570ac23fcb84ba14645dfc6ae7cdf43a5bbbef94071eac384ae63910c2ccd93"
+regenerated_exact_verification_passed = true
+published_exact_verification_passed = true
+matches_timing_run_byte_for_byte = true
+wall_seconds = 1890.631683307

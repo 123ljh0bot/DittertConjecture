@@ -1,0 +1,128 @@
+exact_certificate_verified = true
+template_solver_status = "OPTIMAL"
+julia_version = "1.12.6"
+selected_template_level = 1
+fit_solver_status = "SLOW_PROGRESS"
+started_utc = "2026-12-13T07:51:49.250"
+lambda = "12//25"
+total_wall_seconds = 266.17251648
+dimension = 5
+peak_process_rss_bytes = 5052850176
+updated_utc = "2026-12-13T07:56:15.473"
+lean_kernel_verified = false
+
+[steps.reduced_SDP_least_squares]
+peak_process_rss_bytes = 2147151872
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:52:54.731"
+finished_utc = "2026-12-13T07:53:06.683"
+sampled_step_rss_bytes = 2010365952
+wall_seconds = 11.952378015
+
+[steps.rational_recovery]
+peak_process_rss_bytes = 2213777408
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:53:10.885"
+finished_utc = "2026-12-13T07:53:15.788"
+sampled_step_rss_bytes = 1978896384
+wall_seconds = 4.90320078
+
+[steps.independent_exact_verification]
+peak_process_rss_bytes = 4860768256
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:53:16.185"
+finished_utc = "2026-12-13T07:56:05.190"
+sampled_step_rss_bytes = 4620836864
+wall_seconds = 169.004869
+
+[steps.target_construction]
+peak_process_rss_bytes = 875036672
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:51:49.350"
+finished_utc = "2026-12-13T07:51:50.739"
+sampled_step_rss_bytes = 875036672
+wall_seconds = 1.388260033
+
+[steps.selected_kernel_and_block_reduction]
+peak_process_rss_bytes = 2147151872
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:52:41.390"
+finished_utc = "2026-12-13T07:52:54.676"
+sampled_step_rss_bytes = 2010365952
+wall_seconds = 13.286525949
+
+[steps.coefficient_system]
+peak_process_rss_bytes = 1681027072
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:52:06.499"
+finished_utc = "2026-12-13T07:52:27.227"
+sampled_step_rss_bytes = 1553088512
+wall_seconds = 20.728977055
+
+[steps.equality_gauge_fill]
+peak_process_rss_bytes = 2147151872
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:53:07.090"
+finished_utc = "2026-12-13T07:53:10.829"
+sampled_step_rss_bytes = 2014789632
+wall_seconds = 3.739786559
+
+[steps.SOS_numerical_solve_level1]
+peak_process_rss_bytes = 1685549056
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:52:27.614"
+finished_utc = "2026-12-13T07:52:39.903"
+sampled_step_rss_bytes = 1553088512
+wall_seconds = 12.288477187
+
+[steps.group_construction]
+peak_process_rss_bytes = 1333006336
+peak_scope = "process lifetime through end of this stage"
+status = "completed"
+started_utc = "2026-12-13T07:51:50.825"
+finished_utc = "2026-12-13T07:52:06.147"
+sampled_step_rss_bytes = 1079156736
+wall_seconds = 15.322753849
+
+[solver_runs.least_squares_fit]
+solve_seconds = 2.0281034111976624
+raw_status = "Mosek.MSK_RES_TRM_STALL"
+optimizer_threads = 8
+termination_status = "SLOW_PROGRESS"
+time_limit_seconds = 600
+epsilon = 1.0e-6
+primal_status = "FEASIBLE_POINT"
+has_values = true
+
+[solver_runs.level1]
+solve_seconds = 0.26976897567510605
+raw_status = "Mosek.MSK_SOL_STA_OPTIMAL"
+optimizer_threads = 8
+termination_status = "OPTIMAL"
+time_limit_seconds = 3600
+primal_status = "FEASIBLE_POINT"
+lambda = 0.6485653110051831
+has_values = true
+
+[template_statistics]
+weight_kinds = ["main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "main", "single", "single", "single", "single", "single", "single", "single", "single", "single", "single", "single", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "disjoint", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same", "same"]
+target_degree = 5
+block_labels = ["main_5_5_t-1_d0", "main_5_5_t1_d0", "main_5_4-1_t0_d0", "main_5_3-2_t0_d0", "main_5_3-1-1_t0_d0", "main_5_2-2-1_t0_d0", "main_4-1_4-1_t-1_d0", "main_4-1_4-1_t1_d0", "main_4-1_3-2_t0_d0", "main_4-1_3-1-1_t0_d0", "main_4-1_2-2-1_t0_d0", "main_3-2_3-2_t-1_d0", "main_3-2_3-2_t1_d0", "main_3-2_3-1-1_t0_d0", "main_3-2_2-2-1_t0_d0", "main_3-1-1_3-1-1_t-1_d0", "main_3-1-1_3-1-1_t1_d0", "main_3-1-1_2-2-1_t0_d0", "main_3-1-1_2-1-1-1_t0_d0", "main_2-2-1_2-2-1_t1_d0", "main_2-1-1-1_2-1-1-1_t1_d0", "single_4_4_t-1_d0", "single_4_4_t1_d0", "single_4_3-1_t0_d0", "single_4_2-2_t0_d0", "single_4_2-1-1_t0_d0", "single_3-1_3-1_t-1_d0", "single_3-1_3-1_t1_d0", "single_3-1_2-2_t0_d0", "single_3-1_2-1-1_t0_d0", "single_2-2_2-2_t1_d0", "single_2-1-1_2-1-1_t1_d0", "disjoint_3_3_t-1_d-1", "disjoint_3_3_t-1_d1", "disjoint_3_3_t1_d-1", "disjoint_3_3_t1_d1", "disjoint_3_2-1_t0_d-1", "disjoint_3_2-1_t0_d1", "disjoint_3_1-1-1_t0_d-1", "disjoint_3_1-1-1_t0_d1", "disjoint_2-1_2-1_t-1_d-1", "disjoint_2-1_2-1_t-1_d1", "disjoint_2-1_2-1_t1_d-1", "disjoint_2-1_2-1_t1_d1", "disjoint_2-1_1-1-1_t0_d-1", "disjoint_2-1_1-1-1_t0_d1", "disjoint_1-1-1_1-1-1_t1_d1", "same_4_2_3", "same_4_2_2-1", "same_4_2_1-1-1", "same_4_1-1_3", "same_4_1-1_2-1", "same_3-1_2_3", "same_3-1_2_2-1", "same_3-1_2_1-1-1", "same_3-1_1-1_3", "same_3-1_1-1_2-1", "same_2-2_2_3", "same_2-2_2_2-1", "same_2-2_1-1_3", "same_2-2_1-1_2-1", "same_2-1-1_2_3", "same_2-1-1_2_2-1", "same_2-1-1_2_1-1-1", "same_2-1-1_1-1_3", "same_2-1-1_1-1_2-1"]
+dimension = 5
+relaxation_order = 3
+degree_bound = 6
+gram_coordinates = 3466
+coefficient_rows = 243
+variables = 25
+block_dimensions = [4, 11, 20, 10, 5, 1, 10, 21, 16, 11, 3, 2, 7, 6, 2, 1, 6, 2, 1, 1, 1, 7, 14, 16, 4, 1, 4, 10, 3, 2, 1, 1, 14, 13, 14, 26, 17, 23, 2, 1, 5, 4, 5, 12, 1, 2, 1, 25, 16, 1, 12, 5, 19, 14, 2, 11, 5, 5, 3, 2, 1, 1, 2, 1, 2, 1]
+equality_multiplier_coordinates = 87
+coefficient_columns = 3553
+gram_blocks = 66

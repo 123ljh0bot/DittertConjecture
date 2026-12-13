@@ -2,7 +2,7 @@
 
 julia_version = "1.12.6"
 manifest_format = "2.0"
-project_hash = "41126d5da8eee3d4a1869e9bfe4f74ba2270547a"
+project_hash = "4729a81875548b06ea3b2ba735a55263062bcf92"
 
 [[deps.AbstractAlgebra]]
 deps = ["Compat", "LinearAlgebra", "MacroTools", "PrecompileTools", "Preferences", "Random", "RandomExtensions"]
@@ -89,7 +89,7 @@ uuid = "b552c78f-8df3-52c6-915a-8e097449b14b"
 version = "1.18.1"
 
 [[deps.DittertPaperReproduction]]
-deps = ["Dates", "JuMP", "LinearAlgebra", "MosekTools", "Nemo", "Serialization", "TOML", "Test"]
+deps = ["Dates", "JuMP", "LinearAlgebra", "MosekTools", "Nemo", "Random", "SHA", "Serialization", "TOML", "Test"]
 path = "."
 uuid = "c6387280-4938-4e10-9020-a4eb79ac2106"
 version = "0.1.0"
