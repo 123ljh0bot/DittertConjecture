@@ -1,0 +1,13 @@
+import Certificate.Stage8
+import Certificate.Stage9Identity
+noncomputable section
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+theorem stage9_nonneg (x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 : ℝ)
+    (h0 : 0 ≤ x0) (h1 : 0 ≤ x1) (h2 : 0 ≤ x2) (h3 : 0 ≤ x3) (h4 : 0 ≤ x4) (h5 : 0 ≤ x5) (h6 : 0 ≤ x6) (h7 : 0 ≤ x7) (h8 : 0 ≤ x8) (h9 : 0 ≤ x9) (h10 : 0 ≤ x10) (h11 : 0 ≤ x11) (h12 : 0 ≤ x12) (h13 : 0 ≤ x13) (h14 : 0 ≤ x14) (h15 : 0 ≤ x15) (h16 : 0 ≤ x16) (h17 : 0 ≤ x17) (h18 : 0 ≤ x18) (h19 : 0 ≤ x19) (h20 : 0 ≤ x20) (h21 : 0 ≤ x21) (h22 : 0 ≤ x22) (h23 : 0 ≤ x23) (h24 : 0 ≤ x24) :
+    0 ≤ stage9 x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 := by
+  rw [stage9_identity]
+  have ht1 := stage8_nonneg (x0) (x1) (x2) (x3) (x4) (x5) (x6) (x7) (x8) (x9) (x10) (x11) (x12) (x13) (x14) (x15) (x16) (x17) (x18) (x19) (x20) (x21) (x22) (x23) (x24) (h0) (h1) (h2) (h3) (h4) (h5) (h6) (h7) (h8) (h9) (h10) (h11) (h12) (h13) (h14) (h15) (h16) (h17) (h18) (h19) (h20) (h21) (h22) (h23) (h24)
+  have ht2 := stage8_nonneg (x0) (x5) (x10) (x15) (x20) (x1) (x6) (x11) (x16) (x21) (x2) (x7) (x12) (x17) (x22) (x3) (x8) (x13) (x18) (x23) (x4) (x9) (x14) (x19) (x24) (h0) (h5) (h10) (h15) (h20) (h1) (h6) (h11) (h16) (h21) (h2) (h7) (h12) (h17) (h22) (h3) (h8) (h13) (h18) (h23) (h4) (h9) (h14) (h19) (h24)
+  positivity

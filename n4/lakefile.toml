@@ -1,0 +1,13 @@
+name = "DittertPaperN4"
+version = "0.1.0"
+defaultTargets = ["Dittert"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0c154d67103f74be3a0f2c509f72ccbf5be9f2a7"
+
+[[lean_lib]]
+name = "Dittert"
+roots = ["Main", "Audit", "InterfaceDefinitions", "MatrixBridge", "PermanentBridge", "PolynomialData", "Certificate"]
+globs = ["Main", "Audit", "InterfaceDefinitions", "MatrixBridge", "PermanentBridge", "PolynomialData", "Certificate.+"]

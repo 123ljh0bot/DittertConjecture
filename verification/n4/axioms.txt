@@ -1,0 +1,6 @@
+theorem_1_2_quantitative_stability_for_DH4 (A : Matrix4) (hA : A ∈ K4) : 61 / 32 - φ A ≥ 1 / 52 * ‖A - U4‖_F^2
+theorem_1_1_dittert_conjecture_dimension_four (A : Matrix4) (hA : A ∈ K4) : φ A ≤ 61 / 32 ∧ (φ A = 61 / 32 ↔ A = U4)
+'certificate_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'phi_matrix_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'theorem_1_2_quantitative_stability_for_DH4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'theorem_1_1_dittert_conjecture_dimension_four' depends on axioms: [propext, Classical.choice, Quot.sound]

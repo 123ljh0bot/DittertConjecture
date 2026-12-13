@@ -1,0 +1,4 @@
+dimension = 4
+relaxation_order = 2
+paper_lambda_numerator = 8
+paper_lambda_denominator = 13
