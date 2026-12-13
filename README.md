@@ -2,6 +2,8 @@
 
 This repository accompanies *The Dittert Conjecture in Dimension 4*. It contains the four-dimensional Lean proof from Section 5 and the five- and six-dimensional extensions described at the end of that section.
 
+[Fixed reproduction snapshot](https://github.com/123ljh0bot/DittertConjecture/tree/paper-revision-2026-12-13-v2)
+
 | Dimension | Main theorems | Certificate identity | Axiom audit |
 | --- | --- | --- | --- |
 | 4 | [Stability](n4/Main.lean#L6) and [uniqueness](n4/Main.lean#L16) | [Identity.lean](n4/Certificate/Identity.lean) | [Audit.lean](n4/Audit.lean) |
@@ -40,7 +42,7 @@ julia --project=. scripts/verify_exact_data.jl n4/exact_certificate.toml
 
 To reproduce the certificate construction described in Section 4.2, use the common Julia entry point and a valid MOSEK license. The pipeline runs the SDP, performs sequential rational recovery and independently verifies the resulting certificate. The manuscript describes the MOSEK Python API. This implementation uses the same optimizer through Julia, JuMP and MosekTools, and constructs the compressed symmetry coordinates before the numerical solve. Numerical searches can yield different exact certificates. [Entry point](run.jl) · [Pipeline](src/Pipeline.jl) · [SDP](src/NumericalSOS.jl) · [Rational recovery](src/ExactRecovery.jl)
 
-The example below runs the four-dimensional construction in a separate output directory. For dimensions five and six, use the corresponding `instance.toml` and change the output directory. Omitting `--certificate-only` also generates Lean sources inside the output directory. The published proof projects are the pinned trees listed below.
+The example below runs the four-dimensional construction in a separate output directory. For dimensions five and six, use the corresponding `instance.toml` and change the output directory. Omitting `--certificate-only` also generates Lean sources inside the output directory.
 
 ```sh
 mkdir -p .reproduction/n4
@@ -48,15 +50,3 @@ cp n4/instance.toml .reproduction/n4/
 julia --project=. -e 'include("run.jl"); main(ARGS[1], ARGS[2:end])' \
   .reproduction/n4 --certificate-only
 ```
-
-## Source versions
-
-The three Lean projects were imported from the following public commits. The Lean source files and Lake project configurations are unchanged from those commits. This repository adds the shared Julia reproduction code, portable certificates, and verification instructions.
-
-| Directory | Original Lean project commit |
-| --- | --- |
-| `n4/` | [a8e7a885559560ab452447436df1e90bf4c313e3](https://github.com/123ljh0bot/DittertConjecture--4/tree/a8e7a885559560ab452447436df1e90bf4c313e3) |
-| `n5/` | [51f335c26f87c58540c784fc461e9d27315f1b3d](https://github.com/123ljh0bot/DittertConjecture--5/tree/51f335c26f87c58540c784fc461e9d27315f1b3d) |
-| `n6/` | [a54830b172501eca0bb844a7b2ab29809675853a](https://github.com/123ljh0bot/DittertConjecture--6/tree/a54830b172501eca0bb844a7b2ab29809675853a) |
-
-Use the tag `paper-revision-2026-12-13` to retrieve this fixed snapshot.
