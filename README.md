@@ -1,8 +1,8 @@
-# The Dittert Conjecture in Dimension 4
+# A Proof of the Dittert Conjecture in Dimension 4 via an Exact Constrained Sum-of-Squares Certificate
 
-This repository accompanies *The Dittert Conjecture in Dimension 4*. It contains the four-dimensional Lean proof from Section 5 and the five- and six-dimensional extensions described at the end of that section.
+This repository contains the four-dimensional Lean proof from Section 5 and the five- and six-dimensional extensions described at the end of that section.
 
-[Fixed reproduction snapshot](https://github.com/123ljh0bot/DittertConjecture/tree/paper-revision-2026-12-13-v2)
+[Fixed reproduction snapshot](https://github.com/123ljh0bot/DittertConjecture/tree/paper-revision-2026-12-13-v3)
 
 | Dimension | Main theorems | Certificate identity | Axiom audit |
 | --- | --- | --- | --- |
@@ -16,6 +16,14 @@ Install [Elan](https://github.com/leanprover/elan) to manage the Lean toolchain.
 
 From the repository root, run the command for the dimension you want to check. `lake exe cache get` retrieves compiled Mathlib dependencies. `lake build` checks the local proof modules. The final command audits the transitive axioms of the certificate identity, the matrix bridge and the two main theorems.
 
+To download only the files needed for the four-dimensional Lean proof, clone the fixed revision with a sparse checkout.
+
+```sh
+git clone --depth 1 --filter=blob:none --sparse --branch paper-revision-2026-12-13-v3 https://github.com/123ljh0bot/DittertConjecture.git
+cd DittertConjecture
+git sparse-checkout set n4
+```
+
 ```sh
 # Dimension 4
 ( cd n4 && lake exe cache get && lake build && lake env lean Audit.lean )
@@ -27,11 +35,11 @@ From the repository root, run the command for the dimension you want to check. `
 ( cd n6 && lake exe cache get && lake build && lake env lean Audit.lean )
 ```
 
-These commands use the exact data embedded in the Lean sources and require neither Julia nor an SDP solver. The five- and six-dimensional projects contain large generated polynomial identities and can require substantial memory, time and disk space. The four-dimensional project completed a clean build of the local proof modules using cached Mathlib dependencies. The records include the build log and separate axiom output. [Build log](verification/n4/lake-build.log) · [Build record](verification/n4/lake-build.toml) · [Axiom output](verification/n4/axioms.txt)
+These commands use the exact data embedded in the Lean sources. The five- and six-dimensional projects contain large generated polynomial identities and can require substantial memory, time and disk space. The published build and axiom audit logs cover dimension four. [Build log](verification/n4/lake-build.log) · [Build record](verification/n4/lake-build.toml) · [Axiom output](verification/n4/axioms.txt)
 
 ## Check or regenerate the rational certificates
 
-The portable rational certificates for independent algebraic verification are available as TOML files. Raw numerical solver snapshots and serialized Julia caches are not bundled. [N4 certificate](n4/exact_certificate.toml) · [N5 certificate](n5/exact_certificate.toml) · [N6 certificate](n6/exact_certificate.toml)
+The portable rational certificates corresponding to the Lean projects are available as TOML files. The reported certificate construction timings come from separate runs of the pipeline. Raw numerical solver snapshots and serialized Julia caches are not bundled. [N4 certificate](n4/exact_certificate.toml) · [N5 certificate](n5/exact_certificate.toml) · [N6 certificate](n6/exact_certificate.toml)
 
 From the repository root, use Julia `1.12.6` with the supplied `Project.toml` and `Manifest.toml`. Install the pinned Julia dependencies once, then pass any of the three certificate files to the verifier. The verifier checks the supplied certificate in exact arithmetic without running the solver. The Julia package loads the solver interface as a dependency.
 
@@ -42,7 +50,9 @@ julia --project=. scripts/verify_exact_data.jl n4/exact_certificate.toml
 
 To reproduce the certificate construction described in Section 4.2, use the common Julia entry point and a valid MOSEK license. The pipeline runs the SDP, performs sequential rational recovery and independently verifies the resulting certificate. The manuscript describes the MOSEK Python API. This implementation uses the same optimizer through Julia, JuMP and MosekTools, and constructs the compressed symmetry coordinates before the numerical solve. Numerical searches can yield different exact certificates. [Entry point](run.jl) · [Pipeline](src/Pipeline.jl) · [SDP](src/NumericalSOS.jl) · [Rational recovery](src/ExactRecovery.jl)
 
-The example below runs the four-dimensional construction in a separate output directory. For dimensions five and six, use the corresponding `instance.toml` and change the output directory. Omitting `--certificate-only` also generates Lean sources inside the output directory.
+The four-dimensional rerun with Julia 1.12.6 and MOSEK 11.2.5 recovered a certificate for the same stability bound as the paper. Its TOML output matched the earlier timing run byte for byte. The certificate encoded in the published Lean proof is verified separately. [Rerun record](verification/n4/julia-reproduction.toml)
+
+The example below runs the four-dimensional construction in a separate output directory. For dimensions five and six, use the corresponding `instance.toml` and change the output directory. Omitting `--certificate-only` also generates Lean sources inside the output directory. The published Lean projects include an additional proof-slicing step for dimension four and separate dependency manifests. Use the fixed snapshot above to obtain that source layout and those manifests.
 
 ```sh
 mkdir -p .reproduction/n4
